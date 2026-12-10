@@ -1,0 +1,10 @@
+{
+    "email": "amarta@gmail.com",
+    "passwordHash": "scrypt$66246dd86ce0c4c8e41603aa310f4d5d$945219f59adff25f769aadbfa9b02d4e32fa5278c6b0107227731bbfc5170b8d85994a85d70de333f6ce116c8592b6114de5fc6ef01e84c7381d9f46ae2633ee",
+    "createdAt": "2026-11-17T14:02:24.412+00:00Z"
+},
+{
+    "email": "mominam@gmail.com",
+    "passwordHash": "scrypt$a75d790d9bb897b9ca404c07c3312e40$bd3ff7d5c83c309a70464bbbacc54ecd6f3d6f392490b3ea5548109787c560538bbfc6cd0a9eae2f1cf64daf79a5b9133673a3d7fee254c9dca3fed76a47105f",
+    "createdAt": "2026-11-19T08:47:19.231+00:00Z"
+}
